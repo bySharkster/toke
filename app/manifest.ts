@@ -25,7 +25,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'Toke',
     short_name: 'Toke',
     scope: `${process.env.NEXT_PUBLIC_SITE_URL}/`,
-    start_url: `${process.env.NEXT_PUBLIC_SITE_URL}/dashboard/`,
+    start_url: `${process.env.NEXT_PUBLIC_SITE_URL}/`,
     description:
       'Toke es una app ultrarrápida construida por un ingeniero en automatización y software que prioriza la sencillez y la fiabilidad offline, enfocándose en la tranquilidad personal en lugar de la productividad agresiva.',
     id: `${process.env.NEXT_PUBLIC_SITE_URL}`,
